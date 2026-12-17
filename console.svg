@@ -127,7 +127,7 @@
     <!-- row 6 -->
     <rect x="16" y="268" width="368" height="1" fill="#0f2035"/>
     <text x="30" y="285" fill="#5a8aaa" class="fadein-6">STYLE</text>
-    <text x="200" y="285" fill="#ffd60a" class="fadein-6"><tspan class="blink-f">Electrial Armor</tspan></text>
+    <text x="200" y="285" fill="#ffd60a" class="fadein-6">Electric Armor</text>
   </g>
 
 
