@@ -219,7 +219,7 @@
   <!-- AI tools -->
   <g class="mono fadein-5">
     <rect x="28" y="394" width="64" height="20" rx="3" fill="#ffffff"/>
-    <text x="36" y="408" fill="#000000" font-size="9" letter-spacing="1">AI TOOLS</text>
+    <text x="36" y="408" fill="#000000" font-size="9" font-weight="bold" letter-spacing="1">AI TOOLS</text>
     <rect x="100" y="394" width="48" height="20" rx="3" fill="#051510" stroke="#054030" stroke-width="1"/>
     <text x="108" y="408" fill="#06d6a0" font-size="9" letter-spacing="1">GPT</text>
     <rect x="156" y="394" width="64" height="20" rx="3" fill="#061018" stroke="#1a4060" stroke-width="1"/>
