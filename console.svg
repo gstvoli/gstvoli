@@ -25,17 +25,17 @@
 
       /* LANGUAGES:CSS:START */
       .bar-lang-0 { animation: bar-lang-0 1s ease forwards; animation-delay: 1.8s; }
-      @keyframes bar-lang-0 { from{width:0} to{width:134.91px} }
+      @keyframes bar-lang-0 { from{width:0} to{width:135.37px} }
       .bar-lang-1 { animation: bar-lang-1 1s ease forwards; animation-delay: 2.0s; }
-      @keyframes bar-lang-1 { from{width:0} to{width:11.28px} }
+      @keyframes bar-lang-1 { from{width:0} to{width:11.20px} }
       .bar-lang-2 { animation: bar-lang-2 1s ease forwards; animation-delay: 2.2s; }
-      @keyframes bar-lang-2 { from{width:0} to{width:9.26px} }
+      @keyframes bar-lang-2 { from{width:0} to{width:9.20px} }
       .bar-lang-3 { animation: bar-lang-3 1s ease forwards; animation-delay: 2.4s; }
-      @keyframes bar-lang-3 { from{width:0} to{width:9.15px} }
+      @keyframes bar-lang-3 { from{width:0} to{width:9.08px} }
       .bar-lang-4 { animation: bar-lang-4 1s ease forwards; animation-delay: 2.6s; }
-      @keyframes bar-lang-4 { from{width:0} to{width:6.11px} }
+      @keyframes bar-lang-4 { from{width:0} to{width:6.06px} }
       .bar-lang-5 { animation: bar-lang-5 1s ease forwards; animation-delay: 2.8s; }
-      @keyframes bar-lang-5 { from{width:0} to{width:5.79px} }
+      @keyframes bar-lang-5 { from{width:0} to{width:5.75px} }
       /* LANGUAGES:CSS:END */
 
       /* Accent line sweep */
@@ -145,28 +145,28 @@
   <g class="mono fadein-3">
     <text x="410" y="176" fill="#c8e6f5" font-size="11">TypeScript</text>
     <rect x="510" y="169" width="200" height="6" rx="2" fill="#0d1e33"/>
-    <rect x="510" y="169" width="134.91" height="6" rx="2" fill="#5ac8fa" class="bar-lang-0"/>
-    <text x="720" y="176" fill="#5a8aaa" font-size="10">67.46%</text>
+    <rect x="510" y="169" width="135.37" height="6" rx="2" fill="#5ac8fa" class="bar-lang-0"/>
+    <text x="720" y="176" fill="#5a8aaa" font-size="10">67.68%</text>
     <text x="410" y="198" fill="#c8e6f5" font-size="11">JavaScript</text>
     <rect x="510" y="191" width="200" height="6" rx="2" fill="#0d1e33"/>
-    <rect x="510" y="191" width="11.28" height="6" rx="2" fill="#ffd60a" class="bar-lang-1"/>
-    <text x="720" y="198" fill="#5a8aaa" font-size="10">5.64%</text>
+    <rect x="510" y="191" width="11.20" height="6" rx="2" fill="#ffd60a" class="bar-lang-1"/>
+    <text x="720" y="198" fill="#5a8aaa" font-size="10">5.60%</text>
     <text x="410" y="220" fill="#c8e6f5" font-size="11">CSS</text>
     <rect x="510" y="213" width="200" height="6" rx="2" fill="#0d1e33"/>
-    <rect x="510" y="213" width="9.26" height="6" rx="2" fill="#4fc3f7" class="bar-lang-2"/>
-    <text x="720" y="220" fill="#5a8aaa" font-size="10">4.63%</text>
+    <rect x="510" y="213" width="9.20" height="6" rx="2" fill="#4fc3f7" class="bar-lang-2"/>
+    <text x="720" y="220" fill="#5a8aaa" font-size="10">4.60%</text>
     <text x="410" y="242" fill="#c8e6f5" font-size="11">C#</text>
     <rect x="510" y="235" width="200" height="6" rx="2" fill="#0d1e33"/>
-    <rect x="510" y="235" width="9.15" height="6" rx="2" fill="#a78bfa" class="bar-lang-3"/>
-    <text x="720" y="242" fill="#5a8aaa" font-size="10">4.57%</text>
+    <rect x="510" y="235" width="9.08" height="6" rx="2" fill="#a78bfa" class="bar-lang-3"/>
+    <text x="720" y="242" fill="#5a8aaa" font-size="10">4.54%</text>
     <text x="410" y="264" fill="#c8e6f5" font-size="11">Python</text>
     <rect x="510" y="257" width="200" height="6" rx="2" fill="#0d1e33"/>
-    <rect x="510" y="257" width="6.11" height="6" rx="2" fill="#ffd166" class="bar-lang-4"/>
-    <text x="720" y="264" fill="#5a8aaa" font-size="10">3.05%</text>
+    <rect x="510" y="257" width="6.06" height="6" rx="2" fill="#ffd166" class="bar-lang-4"/>
+    <text x="720" y="264" fill="#5a8aaa" font-size="10">3.03%</text>
     <text x="410" y="286" fill="#c8e6f5" font-size="11">Pascal</text>
     <rect x="510" y="279" width="200" height="6" rx="2" fill="#0d1e33"/>
-    <rect x="510" y="279" width="5.79" height="6" rx="2" fill="#06d6a0" class="bar-lang-5"/>
-    <text x="720" y="286" fill="#5a8aaa" font-size="10">2.89%</text>
+    <rect x="510" y="279" width="5.75" height="6" rx="2" fill="#06d6a0" class="bar-lang-5"/>
+    <text x="720" y="286" fill="#5a8aaa" font-size="10">2.87%</text>
   </g>
   <!-- LANGUAGES:ROWS:END -->
 
